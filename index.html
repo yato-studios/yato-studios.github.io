@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Yato Studios – Pixel Games</title>
+<meta name="description" content="Yato Studios: small pixel games, made with love. Home of Caty Bird – the pixel cat arcade for Android.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%238fd3ff'/%3E%3Crect x='3' y='3' width='10' height='10' fill='%23ffb347'/%3E%3C/svg%3E">
+<style>
+  :root{
+    color-scheme:light;
+    --sky:#8fd3ff; --card:#ffffff; --ink:#10183a; --muted:#2a3a7a;
+    --line:#1b2a6b; --accent:#ffb347; --accent-ink:#2a1a00; --link:#0b3d91;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--sky); color:var(--ink);
+    font:16px/1.65 ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+    padding-left:max(18px,env(safe-area-inset-left,0px));
+    padding-right:max(18px,env(safe-area-inset-right,0px));
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:28px 0 56px}
+  header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:34px}
+  .brand{font-size:1.25rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+  nav a{margin-right:14px}
+  nav a:last-child{margin-right:0}
+  a{color:var(--link)}
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--line);outline-offset:3px}
+  h1{font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.2;margin:0 0 10px;text-wrap:balance}
+  h2{font-size:1.1rem;margin:0 0 10px;letter-spacing:.05em;text-transform:uppercase;color:var(--line)}
+  p{margin:0 0 12px}
+  .lead{color:var(--muted);font-size:1.05rem;margin-bottom:34px}
+  .card{
+    background:var(--card); border:3px solid var(--line); border-radius:4px;
+    box-shadow:6px 6px 0 var(--line); padding:22px; margin-bottom:34px;
+  }
+  .card h2{text-transform:none;font-size:1.3rem;letter-spacing:0}
+  .btn{
+    display:inline-block; background:var(--accent); color:var(--accent-ink); text-decoration:none;
+    font-weight:700; padding:12px 18px; border:3px solid #7a4a00; border-radius:4px;
+    box-shadow:4px 4px 0 var(--line); margin-top:6px;
+  }
+  .btn:hover{transform:translate(-1px,-1px)}
+  .small{color:var(--muted);font-size:.9rem}
+  section{margin-bottom:34px}
+  address{font-style:normal}
+  footer{border-top:2px dashed var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">Yato Studios</div>
+  <nav aria-label="Navigation">
+    <a href="#game">Game</a>
+    <a href="#contact">Contact</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#legal">Legal Notice</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Small pixel games, made with love.</h1>
+  <p class="lead">Yato Studios is an independent game studio. We make short, snappy arcade games for Android – perfect for a quick break, with lots of pixel charm.</p>
+
+  <section id="game" class="card" aria-labelledby="caty">
+    <h2 id="caty">Caty Bird: Pixel Cat Arcade</h2>
+    <p>Tap to flap! Guide a cute pixel cat through the pipes. How far can you fly? Collect points, unlock new cats and skies, and take on different game modes.</p>
+    <p class="small">For Android · Playable in English, Deutsch, 日本語, 한국어 and 简体中文 · Free with ads, optional one-time purchase to remove ads</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.catybird.game" rel="noopener">View on Google Play</a>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact</h2>
+    <p>Questions, feedback or found a bug? Get in touch:</p>
+    <p>Email: <a href="mailto:yato.studios@gmail.com">yato.studios@gmail.com</a><br>
+    Instagram: <a href="https://www.instagram.com/yato.studios/" rel="noopener">@yato.studios</a></p>
+  </section>
+
+  <section id="privacy" aria-labelledby="privacy-h">
+    <h2 id="privacy-h">Privacy</h2>
+    <p>This website uses no cookies, no analytics and loads no external fonts. For information about the game (for example ads via Google AdMob), please read the <a href="https://claude.ai/artifact/LzHMNhSBYcu6LvoeoQfHfV" rel="noopener">Caty Bird privacy policy</a>.</p>
+    <p class="small">This site is hosted on GitHub Pages, which processes technical connection data (such as the IP address) when you visit.</p>
+  </section>
+
+  <section id="legal" aria-labelledby="legal-h">
+    <h2 id="legal-h">Legal Notice / Impressum</h2>
+    <address>
+      Yato Studios<br>
+      Operated by: Tayyib Kursunlu<br>
+      Wolliner Straße 43<br>
+      13355 Berlin<br>
+      Germany
+    </address>
+    <p style="margin-top:10px">Email: <a href="mailto:yato.studios@gmail.com">yato.studios@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>© 2026 Yato Studios · <a href="#top">Back to top</a></footer>
+
+</div>
+</body>
+</html>
