@@ -24,7 +24,7 @@
   .wrap{max-width:720px;margin:0 auto;padding:28px 0 56px}
   header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:34px}
   .brand{font-size:1.25rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-  nav a{margin-right:14px}
+  nav a{margin-right:14px;white-space:nowrap}
   nav a:last-child{margin-right:0}
   a{color:var(--link)}
   a:focus-visible,.btn:focus-visible{outline:3px solid var(--line);outline-offset:3px}
@@ -32,17 +32,22 @@
   h2{font-size:1.1rem;margin:0 0 10px;letter-spacing:.05em;text-transform:uppercase;color:var(--line)}
   p{margin:0 0 12px}
   .lead{color:var(--muted);font-size:1.05rem;margin-bottom:34px}
-  .card{
-    background:var(--card); border:3px solid var(--line); border-radius:4px;
-    box-shadow:6px 6px 0 var(--line); padding:22px; margin-bottom:34px;
-  }
-  .card h2{text-transform:none;font-size:1.3rem;letter-spacing:0}
   .btn{
     display:inline-block; background:var(--accent); color:var(--accent-ink); text-decoration:none;
-    font-weight:700; padding:12px 18px; border:3px solid #7a4a00; border-radius:4px;
-    box-shadow:4px 4px 0 var(--line); margin-top:6px;
+    font-weight:700; padding:6px 12px; font-size:.88rem; border:2px solid #7a4a00; border-radius:4px;
+    box-shadow:3px 3px 0 var(--line);
   }
   .btn:hover{transform:translate(-1px,-1px)}
+  .games{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+  .game{
+    display:flex; gap:14px; align-items:flex-start; background:var(--card);
+    border:3px solid var(--line); border-radius:4px; box-shadow:5px 5px 0 var(--line); padding:14px;
+  }
+  .game-icon{width:72px;height:72px;flex:none;border:3px solid var(--line);border-radius:14px;display:block}
+  .game-body{min-width:0}
+  .game h3{margin:0;font-size:1.1rem;line-height:1.3}
+  .game-sub{margin:0 0 6px;font-size:.85rem;color:var(--muted)}
+  .game-text{font-size:.92rem;margin:0 0 10px}
   .small{color:var(--muted);font-size:.9rem}
   section{margin-bottom:34px}
   address{font-style:normal}
@@ -55,7 +60,7 @@
 <header>
   <div class="brand">Yato Studios</div>
   <nav aria-label="Navigation">
-    <a href="#game">Game</a>
+    <a href="#games">Games</a>
     <a href="#contact">Contact</a>
     <a href="#privacy">Privacy</a>
     <a href="#legal">Legal Notice</a>
@@ -66,11 +71,19 @@
   <h1>Small pixel games, made with love.</h1>
   <p class="lead">Yato Studios is an independent game studio. We make short, snappy arcade games for Android – perfect for a quick break, with lots of pixel charm.</p>
 
-  <section id="game" class="card" aria-labelledby="caty">
-    <h2 id="caty">Caty Bird: Pixel Cat Arcade</h2>
-    <p>Tap to flap! Guide a cute pixel cat through the pipes. How far can you fly? Collect points, unlock new cats and skies, and take on different game modes.</p>
-    <p class="small">For Android · Playable in English, Deutsch, 日本語, 한국어 and 简体中文 · Free with ads, optional one-time purchase to remove ads</p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.catybird.game" rel="noopener">View on Google Play</a>
+  <section id="games" aria-labelledby="games-h">
+    <h2 id="games-h">Games</h2>
+    <div class="games">
+      <article class="game">
+        <img class="game-icon" src="data:image/webp;base64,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" width="72" height="72" alt="Caty Bird app icon">
+        <div class="game-body">
+          <h3>Caty Bird</h3>
+          <p class="game-sub">Pixel Cat Arcade</p>
+          <p class="game-text">Tap to flap! Guide a cute pixel cat through the pipes.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.catybird.game" rel="noopener">View on Google Play</a>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section id="contact" aria-labelledby="contact-h">
